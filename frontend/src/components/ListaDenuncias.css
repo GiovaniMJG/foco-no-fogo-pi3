@@ -1,0 +1,28 @@
+.lista-denuncias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+}
+.denuncia-list-item {
+  text-align: left;
+  background: #151515;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  color: var(--text-color);
+  padding: 10px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.denuncia-list-item:hover, .denuncia-list-item.ativa {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px rgba(255,140,0,0.2);
+}
+.denuncia-tipo {
+  font-weight: 700;
+}
+.denuncia-local, .denuncia-data, .lista-vazia {
+  color: var(--muted);
+  font-size: 0.86rem;
+}
